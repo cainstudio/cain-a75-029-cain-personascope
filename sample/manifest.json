@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 10635,
+      "sha256": "bbebd4da9ea5282ca53492d6236583761b8c994219c0d179f9592e44505151f9"
+    },
+    "report.md": {
+      "bytes": 2076,
+      "sha256": "83db0070e2019f1abb8b543ae50256f0a124f36b60f2728519fe08033967fa05"
+    }
+  },
+  "created_at": "2026-12-04T11:16:36Z",
+  "engine": "personal_context",
+  "engine_module": "cain_a75_engines/personalcontext/engine.py",
+  "name": "Personal Context Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-029",
+  "status": "DELIVERABLE"
+}
